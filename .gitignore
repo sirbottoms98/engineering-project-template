@@ -1,0 +1,7 @@
+# Local secrets and machine-specific files
+.env
+.env.*
+!.env.example
+.DS_Store
+*.swp
+# Add technology-specific exclusions when the stack is selected.
